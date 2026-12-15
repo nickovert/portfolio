@@ -187,6 +187,11 @@ li {
 .project {
     padding: 15px 0;
     border-bottom: 1px solid #cccccc;
+    margin-bottom: 15px;
+}
+
+.project:last-child {
+    border-bottom: none;
 }
 
 .project h4 {
@@ -255,11 +260,18 @@ footer p {
         max-width: 100%;
     }
 
-    summary {
-        font-size: 16px;
-    }
+    summary:focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 2px;
+}
+
+    a:focus-visible {
+    outline: 2px solid #2563EB;
+    outline-offset: 3px;
+}
 
     .dropdown-content {
-        padding: 15px;
-    }
+    padding: 20px;
+    background-color: #f7f7f7;
+    line-height: 1.6;
 }
